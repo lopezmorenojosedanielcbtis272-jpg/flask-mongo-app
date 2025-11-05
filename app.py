@@ -6,7 +6,7 @@ import os
 app = Flask(__name__)
 app.secret_key = os.environ.get("FLASK_SECRET", "dev-secret")
 
-MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://peralta:admin123456@escuela.mraamvk.mongodb.net/escuela")
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://lopezmorenojosedanielcbtis272_db_user:admin123@cluster0.ajwpjn1.mongodb.net/escuela")
 client = MongoClient(MONGO_URI)
 db = client.get_default_database()
 
